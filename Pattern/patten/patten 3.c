@@ -1,0 +1,20 @@
+#include<stdio.h>
+
+main()
+
+{
+	int i,j;
+	
+	for (i=5; i>=j; j++)
+	{
+	
+	for ( j=1;j<=5; j++)
+	
+	{
+	printf("%d",j);
+	}
+	  printf("\n");
+	  
+	}
+	
+}
